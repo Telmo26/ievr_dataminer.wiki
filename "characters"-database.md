@@ -8,6 +8,10 @@ This is the internal ID the game uses to refer to the characters. It differs fro
 
 This is the index of the character's name in the game's text databases. From this, to get the actual name of the character you need to go fetch it into the correct text database for your language.
 
+### Description ID
+
+Similarly to the Name ID column, this column is the index of the character's description in the language databases.
+
 ### Element
 
 This is pretty self-explanatory, but here is the mapping between the number and the element:
@@ -33,6 +37,10 @@ This is the archetype the character belongs to, that is the archetype it is the 
 - 3: Tension
 - 4: Rough Play
 - 5: Justice
+
+### Series ID
+
+Similarly to the Name ID and Description ID columns, this column is the index of the character's series of origin in the language databases.
 
 ### Invalid value
 
